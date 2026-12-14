@@ -1,0 +1,480 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101018">
+  <meta name="description" content="Khata-Rist — IT student, guitarist and creative portfolio.">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <script src="script.js" defer></script>
+</head>
+
+
+<body class="intro-lock">
+
+<!-- KHATA-RIST WELCOME SCREEN -->
+<div class="welcome-screen" id="welcomeScreen">
+
+  <div class="welcome-shade"></div>
+
+  <div class="welcome-circle">
+
+    <h1 class="welcome-logo">
+      KHATA<br><span>-RIST</span>
+    </h1>
+
+    <div class="welcome-loader">
+      <span class="welcome-loader-track">
+        <span class="welcome-loader-progress"></span>
+      </span>
+    </div>
+
+  </div>
+</div>
+
+<header class="header">
+  <a class="logo">KHATA<span>-RIST</span></a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+
+
+<nav id="mainNav">
+  <a href="#home" data-en="Home" data-ja="ホーム">Home</a>
+  <a href="#about" data-en="About" data-ja="自己紹介">About</a>
+  <a href="#skills" data-en="Skills" data-ja="スキル">Skills</a>
+  <a href="#bands" data-en="Bands" data-ja="バンド">Bands</a>
+  <a href="#dreams" data-en="Dreams" data-ja="夢">Dreams</a>
+  <a href="#projects" data-en="Projects" data-ja="作品">Projects</a>
+  <a href="#contact" data-en="Contact" data-ja="お問い合わせ">Contact</a>
+</nav>
+
+  <div class="language">
+    <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme">
+  <i class="fa-solid fa-sun"></i>
+</button>
+    <button id="languageToggle">🇺🇸 EN <i class="fa-solid fa-chevron-down"></i></button>
+    <div class="language-menu" id="languageMenu">
+      <button data-lang="en">🇺🇸 English</button>
+      <button data-lang="ja">🇯🇵 日本語</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="small-title">
+        <span class="online-dot"></span>
+        <span data-en="DREAMER · IT STUDENT · GUITARIST"
+              data-ja="夢を追う人 · IT学生 · ギタリスト">
+          DREAMER · IT STUDENT · GUITARIST
+        </span>
+      </p>
+
+      <h2 data-en="A little bit of technology, music and imagination."
+          data-ja="テクノロジー、音楽、そして想像力。">
+        A little bit of technology, music and imagination.
+      </h2>
+
+      <p data-en="I'm from Nepal and currently studying IT in Japan. I love building websites, playing guitar, creating videos and turning dreams into reality."
+         data-ja="ネパール出身で、現在日本でITを勉強しています。Webサイト制作、ギター演奏、動画制作、そして夢を形にすることが好きです。">
+        I'm from Nepal and currently studying IT in Japan. I love building websites, playing guitar, creating videos and turning dreams into reality.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#contact" class="btn secondary" data-en="Contact Me" data-ja="お問い合わせ">Contact Me</a>
+      </div>
+
+      <div class="social-links">
+        <a href="https://www.youtube.com/@khatori98" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://www.instagram.com/nabinkhatri_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@khatori4" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-heading">
+      <p>01 / INTRODUCTION</p>
+      <h2 data-en="Who Am I?" data-ja="私は誰？">Who Am I?</h2>
+    </div>
+
+    <div class="about-card">
+      <div class="about-icon"><i class="fa-solid fa-user-astronaut"></i></div>
+      <div>
+        <h3 data-en="Learning today. Creating tomorrow."
+            data-ja="今日学び、明日を創る。">
+          Learning today. Creating tomorrow.
+        </h3>
+
+        <p data-en="I'm originally from Nepal and currently living in Japan. I'm studying Information Technology and learning HTML, CSS, JavaScript, Java, Python and SQL. My goal is to become a skilled IT engineer and create useful digital experiences."
+           data-ja="ネパール出身で、現在日本に住んでいます。情報技術を学び、HTML、CSS、JavaScript、Java、Python、SQLを勉強しています。将来はITエンジニアとして成長し、役に立つデジタル体験を作ることが目標です。">
+          I'm originally from Nepal and currently living in Japan. I'm studying Information Technology and learning HTML, CSS, JavaScript, Java, Python and SQL. My goal is to become a skilled IT engineer and create useful digital experiences.
+        </p>
+
+        <p data-en="But my world is not only technology. Music, guitar, singing, video editing and storytelling are also part of my life."
+           data-ja="でも、私の世界はテクノロジーだけではありません。音楽、ギター、歌、動画編集、ストーリー制作も私の大切な活動です。">
+          But my world is not only technology. Music, guitar, singing, video editing and storytelling are also part of my life.
+        </p>
+
+        <div class="facts">
+          <div><strong>Nepal → Japan</strong><span>My journey</span></div>
+          <div><strong>IT & Web</strong><span>My learning</span></div>
+          <div><strong>Music & Art</strong><span>My passion</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-heading">
+      <p>02 / MY TOOLBOX</p>
+      <h2 data-en="Skills & Technologies" data-ja="スキルと技術">Skills & Technologies</h2>
+      <p data-en="Things I'm learning and practicing every day."
+         data-ja="毎日学び、練習していること。">
+        Things I'm learning and practicing every day.
+      </p>
+    </div>
+
+    <div class="skill-grid">
+      <article class="skill-card"><i class="fa-brands fa-html5"></i><h3>HTML</h3><p>Web Structure</p></article>
+      <article class="skill-card"><i class="fa-brands fa-css3-alt"></i><h3>CSS</h3><p>Web Design</p></article>
+      <article class="skill-card"><i class="fa-brands fa-js"></i><h3>JavaScript</h3><p>Web Interaction</p></article>
+      <article class="skill-card"><i class="fa-brands fa-java"></i><h3>Java</h3><p>Programming</p></article>
+      <article class="skill-card"><i class="fa-brands fa-python"></i><h3>Python</h3><p>Programming</p></article>
+      <article class="skill-card"><i class="fa-solid fa-database"></i><h3>SQL</h3><p>Database</p></article>
+      <article class="skill-card"><i class="fa-brands fa-wordpress"></i><h3>WordPress</h3><p>Website Building</p></article>
+      <article class="skill-card"><i class="fa-solid fa-video"></i><h3>Video Editing</h3><p>Creative Editing</p></article>
+    </div>
+  </section>
+
+  <!-- BANDS -->
+  <section class="section" id="bands">
+    <div class="section-heading">
+      <p>03 / MY MUSIC LIFE</p>
+      <h2 data-en="My Bands" data-ja="私のバンド">My Bands</h2>
+      <p data-en="Music is one of the ways I express myself."
+         data-ja="音楽は自分を表現する大切な方法の一つです。">
+        Music is one of the ways I express myself.
+      </p>
+    </div>
+
+    <div class="band-grid">
+      <article class="band-card insanes">
+<div class="band-art">
+  <img src="nepa.jpg" alt="The Insanes Nepal band">
+</div>
+        <div class="band-content">
+          <span class="band-number">BAND 01</span>
+          <h3>The Insanes Nepal</h3>
+          <p data-en="Proud to be part of The Insanes Nepal, sharing music, energy and unforgettable moments."
+             data-ja="The Insanes Nepalの一員として、音楽、エネルギー、忘れられない瞬間を共有しています。">
+            Proud to be part of The Insanes Nepal, sharing music, energy and unforgettable moments.
+          </p>
+          <span class="role"><i class="fa-solid fa-guitar"></i> Guitarist</span>
+        </div>
+      </article>
+
+      <article class="band-card nakamaz">
+<div class="band-art">
+  <img src="naka.png" alt="The Insanes Nepal band">
+</div>
+        <div class="band-content">
+          <span class="band-number">BAND 02</span>
+          <h3>Nakamaz</h3>
+          <p data-en="Creating music and building memories together with the Nakamaz band."
+             data-ja="Nakamazのメンバーと一緒に音楽を作り、思い出を築いています。">
+            Creating music and building memories together with the Nakamaz band.
+          </p>
+          <span class="role"><i class="fa-solid fa-guitar"></i> Guitarist</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- DREAMS -->
+  <section class="section dreams-section" id="dreams">
+    <div class="section-heading">
+      <p>04 / BEYOND TODAY</p>
+      <h2 data-en="My Dreams & Future" data-ja="私の夢と未来">My Dreams & Future</h2>
+      <p data-en="I'm still writing my story. These are some of the dreams that keep me moving."
+         data-ja="私の物語はまだ続いています。前に進む力をくれる夢を紹介します。">
+        I'm still writing my story. These are some of the dreams that keep me moving.
+      </p>
+    </div>
+
+<div class="dream-grid">
+
+  <article class="dream-card">
+    <i class="fa-solid fa-laptop-code"></i>
+    <h3 data-en="Become an IT Engineer"
+        data-ja="ITエンジニアになる">
+      Become an IT Engineer
+    </h3>
+    <p data-en="Build useful websites, applications and systems while continuing to learn new technologies."
+       data-ja="新しい技術を学びながら、役に立つウェブサイトやアプリ、システムを作りたいです。">
+      Build useful websites, applications and systems while continuing to learn new technologies.
+    </p>
+  </article>
+
+  <article class="dream-card">
+    <i class="fa-solid fa-earth-asia"></i>
+    <h3 data-en="Build Something Meaningful"
+        data-ja="意味のあるものを作る">
+      Build Something Meaningful
+    </h3>
+    <p data-en="Create my own digital projects and share my ideas with people around the world."
+       data-ja="自分のデジタルプロジェクトを作り、世界中の人々と自分のアイデアを共有したいです。">
+      Create my own digital projects and share my ideas with people around the world.
+    </p>
+  </article>
+
+  <article class="dream-card">
+    <i class="fa-solid fa-guitar"></i>
+    <h3 data-en="Keep Making Music"
+        data-ja="音楽を続ける">
+      Keep Making Music
+    </h3>
+    <p data-en="Grow as a guitarist, perform with bands and create memories through music."
+       data-ja="ギタリストとして成長し、バンドで演奏して、音楽を通して思い出を作りたいです。">
+      Grow as a guitarist, perform with bands and create memories through music.
+    </p>
+  </article>
+
+  <article class="dream-card">
+    <i class="fa-solid fa-film"></i>
+    <h3 data-en="Tell My Own Stories"
+        data-ja="自分の物語を作る">
+      Tell My Own Stories
+    </h3>
+    <p data-en="Create videos, anime-inspired stories and creative projects from my imagination."
+       data-ja="自分の想像力を生かして、動画やアニメ風の物語、クリエイティブな作品を作りたいです。">
+      Create videos, anime-inspired stories and creative projects from my imagination.
+    </p>
+  </article>
+
+</div>
+
+<div class="dream-quote">
+  <i class="fa-solid fa-quote-left"></i>
+  <h3 data-en="“Someday, I want to create my own story.”"
+      data-ja="「いつか、自分自身の物語を作りたい。」">
+    “Someday, I want to create my own story.”
+  </h3>
+  <p data-en="— Khata-Rist"
+     data-ja="— Khata-Rist">
+    — Khata-Rist
+  </p>
+</div>
+</section>
+
+
+
+<!-- PROJECTS -->
+
+<section class="section" id="projects">
+  <div class="section-heading">
+    <p data-en="05 / MY CREATIVE WORLD"
+       data-ja="05 / 私のクリエイティブな世界">
+      05 / MY CREATIVE WORLD
+    </p>
+
+    <h2 data-en="Projects & Creations"
+        data-ja="プロジェクトと作品">
+      Projects & Creations
+    </h2>
+  </div>
+
+  <div class="project-grid">
+
+    <!-- PROJECT 1 -->
+    <article class="project-card">
+      <a href="https://nndyjamesk-web.github.io/Khatarist"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="project-link">
+
+        <div class="project-image">
+          <img src="logo.png.png" alt="Khata-Rist Website">
+        </div>
+
+        <div class="project-info">
+          <span data-en="WEB DEVELOPMENT" data-ja="ウェブ開発">WEB DEVELOPMENT</span>
+
+          <h3 data-en="Khata-Rist Website" data-ja="Khata-Rist ウェブサイト">
+            Khata-Rist Website
+          </h3>
+
+          <p data-en="My personal portfolio website, bringing together technology, music and creativity."
+             data-ja="テクノロジー、音楽、創造性を一つにした自分のポートフォリオサイトです。">
+            My personal portfolio website, bringing together technology, music and creativity.
+          </p>
+
+          <div class="tags">
+            <b>HTML</b>
+            <b>CSS</b>
+            <b>JavaScript</b>
+          </div>
+        </div>
+      </a>
+    </article>
+
+    <!-- PROJECT 2 -->
+    <article class="project-card">
+      <div class="project-image red">
+        <img src="nakamaz.png" alt="Nakamaz Website">
+      </div>
+
+      <div class="project-info">
+        <span data-en="BAND WEBSITE" data-ja="バンドのウェブサイト">BAND WEBSITE</span>
+
+        <h3 data-en="Nakamaz Website" data-ja="Nakamaz ウェブサイト">
+          Nakamaz Website
+        </h3>
+
+        <p data-en="A website project introducing the band, members, mission and music."
+           data-ja="バンドのメンバー、活動目標、音楽などを紹介するウェブサイトです。">
+          A website project introducing the band, members, mission and music.
+        </p>
+
+        <div class="tags">
+          <b>WordPress</b>
+          <b data-en="Design" data-ja="デザイン">Design</b>
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 3 -->
+    <article class="project-card">
+      <a href="https://nndyjamesk-web.github.io/Khatarist/video.html"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="project-link">
+
+        <div class="project-image blue">
+          <img src="music.jpg" alt="Video Editing">
+        </div>
+
+        <div class="project-info">
+          <span data-en="VIDEO CREATION" data-ja="動画制作">VIDEO CREATION</span>
+
+          <h3 data-en="Video Editing" data-ja="動画編集">Video Editing</h3>
+
+          <p data-en="Personal video edits, music performances and creative visual experiments."
+             data-ja="個人の動画編集、音楽パフォーマンス、さまざまな映像表現に挑戦しています。">
+            Personal video edits, music performances and creative visual experiments.
+          </p>
+
+          <div class="tags">
+            <b data-en="Video" data-ja="動画">Video</b>
+            <b data-en="Editing" data-ja="編集">Editing</b>
+          </div>
+        </div>
+      </a>
+    </article>
+
+    <!-- PROJECT 4 -->
+    <article class="project-card">
+      <a href="https://www.instagram.com/just_you_n_me9823/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="project-link">
+
+        <div class="project-image blue">
+          <img src="anime.JPG" alt="Anime Stories">
+        </div>
+
+        <div class="project-info">
+          <span data-en="STORYTELLING" data-ja="ストーリー制作">STORYTELLING</span>
+
+          <h3 data-en="Anime Stories" data-ja="アニメストーリー">Anime Stories</h3>
+
+          <p data-en="Original anime-inspired characters, stories and short video ideas."
+             data-ja="オリジナルキャラクターやアニメ風の物語、短い動画のアイデアを制作しています。">
+            Original anime-inspired characters, stories and short video ideas.
+          </p>
+
+          <div class="tags">
+            <b>Anime</b>
+            <b data-en="Creative" data-ja="クリエイティブ">Creative</b>
+          </div>
+        </div>
+      </a>
+    </article>
+
+  </div>
+</section>
+
+
+
+<!-- MY GALLERY -->
+
+<section class="section" id="gallery">
+
+  <div class="section-heading">
+    <p data-en="06 / MY MEMORIES"
+       data-ja="06 / 私の思い出">
+      06 / MY MEMORIES
+    </p>
+
+    <h2 data-en="My Gallery"
+        data-ja="私のギャラリー">
+      My Gallery
+    </h2>
+  </div>
+
+  <div class="gallery-grid">
+    <img src="1.JPG" alt="My memory">
+    <img src="2.jpg" alt="My memory">
+    <img src="3.webp" alt="My memory">
+    <img src="4.webp" alt="My memory">
+    <img src="5.jpg" alt="My memory">
+    <img src="6.jpg" alt="My memory">
+  </div>
+
+</section>
+
+
+
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <p class="small-title">07 / LET'S CONNECT</p>
+
+  <h2 data-en="Every great story starts somewhere."
+      data-ja="すべての素晴らしい物語は、小さな一歩から始まる。">
+    Every great story starts somewhere.
+  </h2>
+
+  <p data-en="Thanks for visiting my little world. Feel free to contact me anytime."
+     data-ja="私の小さな世界を訪れてくれてありがとうございます。いつでもお気軽にご連絡ください。">
+    Thanks for visiting my little world. Feel free to contact me anytime.
+  </p>
+<a class="btn primary"
+   href="https://mail.google.com/mail/?view=cm&fs=1&to=nndyjamesk@gmail.com"
+   target="_blank"
+   rel="noopener noreferrer">
+  <i class="fa-solid fa-envelope"></i>
+  nndyjamesk@gmail.com
+</a>
+</section>
+</main>
+
+
+<footer class="footer">
+  <a href="#home" class="logo">KHATA<span>-RIST</span></a>
+  <p>© <span id="year"></span> Khata-Rist. Made with dreams and creativity.</p>
+  <a href="#home" class="top-button"><i class="fa-solid fa-arrow-up"></i></a>
+</footer>
+
+</body>
+</html>
